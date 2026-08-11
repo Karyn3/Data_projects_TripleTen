@@ -1,5 +1,4 @@
 # Data_projects_TripleTen
-# Data Science Portfolio
 
 Welcome to my Data Science Portfolio.
 
